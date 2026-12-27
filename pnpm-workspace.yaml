@@ -1,0 +1,7 @@
+overrides:
+  effect: ^3.22.1
+  mysql2: ^3.24.7
+allowBuilds:
+  prisma: true
+  '@prisma/engines': true
+  '@scarf/scarf': false

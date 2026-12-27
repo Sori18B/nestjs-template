@@ -1,0 +1,11 @@
+services:
+  db:
+    image: postgres:18.7
+    ports: ['127.0.0.1:5433:5432']
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: app_local
+      POSTGRES_DB: app
+    volumes: ['pgdata:/var/lib/postgresql']
+volumes:
+  pgdata:
